@@ -1,0 +1,50 @@
+.app { max-width: 1200px; margin: auto; padding: 1.5rem; font-family: 'Inter', 'Segoe UI', Roboto, sans-serif; background: linear-gradient(140deg,#f3f8ff,#ffffff) fixed; min-height:100vh; }
+.tabs { margin: 1rem 0; display: flex; gap: 0.75rem; }
+.tabs button { margin: 0; padding: .55rem 1.1rem; border: 1px solid #bbd7f6; border-radius: 8px; background: #eaf4ff; color: #06569c; transition: all .2s ease; }
+.tabs button:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(1, 84, 166, 0.15); }
+.tabs button.active { font-weight: 700; color: #fff; background: #135dbe; }
+.grid { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+.grid th, .grid td { border: 1px solid #ddd; padding: .4rem .6rem; }
+.action-row { margin: 0.8rem 0; display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; }
+.error { color: #c93636; font-weight: 600; }
+.success { color: #1d7a2b; font-weight: 600; }
+
+.filter-row { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; align-items: center; }
+.viewer-filter-panel { border: 1px solid #d0e4f8; padding: 1.2rem; border-radius: 14px; background: #fff; margin-bottom: 1.2rem; box-shadow: 0 7px 20px rgba(5, 62, 116, 0.08); }
+.viewer-filter-panel .filter-row { margin-bottom: 0.8rem; align-items: center; }
+.viewer-filter-panel label { font-weight: 700; margin-right: 0.4rem; color: #0f4b85; }
+.viewer-filter-panel input[type="date"], .viewer-filter-panel select { min-width: 160px; padding: 0.45rem 0.65rem; border: 1px solid #b3cdf4; border-radius: 8px; background: #f7fbff; }
+.viewer-filter-panel input[type="date"]:focus, .viewer-filter-panel select:focus { outline: none; border-color: #3f8ee2; box-shadow: 0 0 0 3px rgba(64, 143, 233, 0.15); }
+.dept-panel { margin-top: 0.8rem; margin-bottom: 1rem; border: 1px solid #d2e4fa; padding: 0.8rem; border-radius: 8px; background: #f4f8ff; }
+.dept-panel > div:first-child { margin-bottom: 0.6rem; font-weight: 600; color: #0b4f8c; }
+.dept-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.5rem; margin-top: 0.3rem; }
+.dept-checkbox { font-size: 0.95rem; }
+
+
+
+.row-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.row-card { border: 1px solid #c8dff8; border-radius: 12px; padding: 1rem; background: linear-gradient(120deg, #ffffff, #f5faff); box-shadow: 0 10px 20px rgba(0, 75, 180, 0.08); transition: transform .2s ease, box-shadow .2s ease; }
+.row-card:hover { transform: translateY(-3px); box-shadow: 0 16px 26px rgba(0, 67, 146, 0.18); }
+.row-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; }
+.row-card-header button { border: none; background: #ff5555; color: #fff; padding: 0.35rem 0.7rem; border-radius: 5px; cursor: pointer; box-shadow: 0 2px 8px rgba(231, 77, 77, 0.25); }
+.row-card-header button:hover { background: #e84343; }
+.row-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.field { display: flex; flex-direction: column; gap: 0.3rem; }
+.field label { font-size: 0.85rem; color: #1e4c87; }
+.field input, .field select { padding: 0.45rem 0.6rem; border: 1px solid #9dc5f2; border-radius: 6px; background: #fdfeff; }
+
+.viewer-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.viewer-card { border: 1px solid #c8dff8; border-radius: 12px; padding: 1.1rem; background: linear-gradient(115deg, #ffffff, #eef6ff); box-shadow: 0 8px 18px rgba(1, 90, 160, 0.12); }
+.viewer-card-header { font-weight: 700; margin-bottom: .5rem; color: #0f4b85; }
+.viewer-card-row { margin: .25rem 0; color: #253e67; font-size: 0.95rem; }
+.viewer-card-row strong { color: #0c3d77; }
+
+
+button { cursor: pointer; border: 1px solid #007acc; background: #007acc; color: #fff; padding: .5rem .8rem; border-radius: 5px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@media (max-width: 760px) {
+  .row-card-grid, .filter-row { grid-template-columns: 1fr; display: grid; }
+  .action-row { justify-content: center; }
+}
+

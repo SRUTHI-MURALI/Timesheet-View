@@ -1,0 +1,33 @@
+.timesheet-container {
+  padding: 20px;
+}
+
+.timesheet-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.timesheet-table th {
+  background: #007acc;
+  color: white;
+  padding: 10px;
+}
+
+.timesheet-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.timesheet-table input,
+.timesheet-table select {
+  width: 100%;
+  padding: 5px;
+}
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
